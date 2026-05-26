@@ -1,0 +1,98 @@
+  <!-- ============================================================
+       HONORS ARTIFACT 2 RUBRIC CHECKLIST
+       Required: title, screenshot or link, what the program does,
+       at least 4 coding concepts (one more than CP), one part you
+       understand well, one bug you fixed, what you would improve,
+       AND a deeper explanation of how one section of the code works.
+       ============================================================ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artifact 2: Programming - Michael DeStefano</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Artifact 2: Programming or Interactive Project</h1>
+    <p>Geometry Jump Game</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="artifact1.html">Web Design</a>
+    <a href="artifact2.html">Programming</a>
+    <a href="artifact3.html">AI and Data</a>
+    <a href="artifact4.html">Cybersecurity</a>
+    <a href="artifact5.html">Honors Choice</a>
+    <a href="impact.html">Impact</a>
+    <a href="reflection.html">Reflection</a>
+  </nav>
+
+  <main>
+    <a href="index.html" class="back-link">&larr; Back to homepage</a>
+
+
+    <section class="card">
+      <h2>What This Program Does</h2>
+      <p>My program is a Geometry Dash‑style game where the player controls a shape that has to jump over obstacles. The game screen moves automatically, and the player has to time their jumps to avoid hitting the spikes and platforms. If they crash, the game resets and they can try again to get farther.</p>
+    </section>
+
+    <section class="card">
+      <h2>Screenshot or Visual</h2>
+      <!-- Replace with: <img src="artifact2-screenshot.png" alt="My program running, with the start screen visible"> -->
+        <div class="placeholder">   <img src= "gd.png" alt="A screenshot showing the homepage of my web design project with the navigation visible">
+ </div>  
+    </section>
+
+    <section class="card">
+      <h2>Project Link</h2>
+     <p><a href="https://studio.code.org/projects/gamelab/b4240ef2-4765-4d94-9afa-90e9bb1f6361"> Open the link  &rarr;</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Coding Concepts I Used</h2>
+      <ul>
+        <li><strong>Variables:</strong> I used variables to store things like the player's score and the speed of the spikes.</li>
+        <li><strong>Sprites:</strong> I created sprites for the player square and for the obstacles. Sprites make it easier to move, draw, and detect collisions between the player and the spikes.</li>
+        <li><strong>Loops:</strong> Game Lab runs through the functions like a loop. Inside the code I update the positions of the spikes and set collisions.</li>
+        <li><strong>Functions:</strong>  I wrote my own functions to organize the code, like a function for resetting the game after a crash and a function that spawns new obstacles.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>One Part of the Code I Understand Well</h2>
+      <p>I understand how the gravity factors are set into my code and how they work. When  the player presses the space bar, the cube starts to "fall" upwards, then the velocity changes back to the ground.</p>
+    </section>
+
+    <section class="card">
+      <h2>Deeper Technical Explanation: How One Section Works</h2>
+      <p><strong>The code section:</strong>  if (cube.isTouching(spike) || cube.isTouching(spike2)) {
+      gameState = "over";
+    }
+    
+  } else if (gameState === "over") {
+    background("black");
+    spike.velocityX = 0;
+    spike2.velocityX = 0;
+    coin.velocityX = 0;
+    cube.velocityY = 0;
+    </p>
+      <p><strong>How it works:</strong> I check for a collision every frame using a conditional like <code>if (player.isTouching(obstacle))</code>. When that condition is true, I call a separate function that resets the game.</p>
+    </section>
+
+    <section class="card">
+      <h2>One Bug or Challenge I Fixed</h2>
+      <p>There was a bug where the player could keep jumping in the air and basically fly over all the obstacles. This happened because I let the jump key work all the time. I fixed it by adding a conditional that only allows a jump when the player sprite is touching the ground</p>
+    </section>
+
+    <section class="card">
+      <h2>One Thing I Would Improve</h2>
+      <p>If I had more time, I would add sound effects so that whenever the user was to lose, it would play a death noise or losing sound.</p>
+    </section>
+
+  </main>
+</body>
+</html>
